@@ -8,7 +8,7 @@
     "@testing-library/user-event": "^7.2.1",
     "react": "^16.13.1",
     "react-dom": "^16.13.1",
-    "react-scripts": "3.4.1",
+    "react-scripts": "5.0.1",
     "run": "^1.4.0"
   },
   "scripts": {
@@ -36,7 +36,7 @@
     "babel-plugin-import": "^1.13.0",
     "cross-env": "^7.0.2",
     "customize-cra": "^0.9.1",
-    "less": "^3.11.1",
+    "less": "^3.13.1",
     "less-loader": "^6.0.0",
     "react-app-rewired": "^2.1.6"
   }
